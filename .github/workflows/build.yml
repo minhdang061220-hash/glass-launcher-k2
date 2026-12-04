@@ -19,5 +19,5 @@ jobs:
       - run: gradle assembleDebug --stacktrace
       - uses: actions/upload-artifact@v4
         with:
-          name: GlassLauncher-debug
+          name: GlassLauncher
           path: app/build/outputs/apk/debug/*.apk
